@@ -1,0 +1,8 @@
+{
+  "name": "oura-dev",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ]
+}
